@@ -29,3 +29,10 @@
 >     let (statusCode, statusMessage) = http404Error
 >     let http200Status = (statusCode: 200, description: "OK")
 >     print("the status code is \(http200Status.statusCode)")
+
+* Use optionals where a value may be absent.
+    * There is a value, and it equals x, or
+    * There isn't value at all
+    * The question mark (?) indicates that the value it contains is optional
+    * Set an optional variable to a valueless staty by assigning it the special value **nil**
+    * Access underlying value by adding an exclamation mark (!) to the end of the optional's name, know as _forced unwrapping_
