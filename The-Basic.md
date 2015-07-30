@@ -16,3 +16,16 @@
 * //this is comment /* this is multiple line comment */
 
 * Swift uses _type inference_ to work out the appropriate type. 
+
+* Type aliases define an alternative name for an existing type, with the _typealias_ keywords:
+> typealias AudioSample = UInt16
+
+* Tuples group multiple values into a single compound value:
+    * Can decompose a tuple's contents into separate constants or variables
+    * Alternatively, access the individual element values in a tuple using index number starting at zero
+    * Can name the individual elements in a tuple when the tuple is defined, and can use the element names to access the values of those elements
+    
+>     let http404Error = (404, "Not Found")
+>     let (statusCode, statusMessage) = http404Error
+>     let http200Status = (statusCode: 200, description: "OK")
+>     print("the status code is \(http200Status.statusCode)")
