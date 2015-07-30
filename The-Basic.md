@@ -8,4 +8,11 @@
 > var x = 0.0, y = 0.0, z = 0.0
 
 * Type annotation, place a colon after the constant or variable name, followed by a space, followed by the name of the type to use:
-> var welcomeMessage: String
+> var name: String
+
+* Uses string interpolation to include the name of a constant or variable as a placeholder in a longer string, and to prompt Swift to replace with the current value of that constant or variable.
+> print("My name is \(name)")
+
+* //this is comment /* this is multiple line comment */
+
+* Swift uses _type inference_ to work out the appropriate type. 
