@@ -11,7 +11,7 @@
 > var name: String
 
 * Uses string interpolation to include the name of a constant or variable as a placeholder in a longer string, and to prompt Swift to replace with the current value of that constant or variable.
-> print("My name is \(name)")
+> print("My name is \\(name)")
 
 * //this is comment /* this is multiple line comment */
 
