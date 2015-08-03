@@ -36,3 +36,4 @@
     * The question mark (?) indicates that the value it contains is optional
     * Set an optional variable to a valueless staty by assigning it the special value **nil**
     * Access underlying value by adding an exclamation mark (!) to the end of the optional's name, know as _forced unwrapping_
+    * Can use optional binding to find out whether an optional contains a value.Optional binding can be used with if and while statements to check for a value inside an optional.
