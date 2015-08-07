@@ -13,3 +13,9 @@
     > let message = "\(multiplier) times 2.5 is \(Double(multiplier) * 2.5)"
 
     > // message is "3 times 2.5 is 7.5"
+
+* String literals can include the following special characters:
+
+    * The escaped special characters \0(null character), \\\\(backslash), \t(horizontal tab), \n(line feed), \"(double quote) and \'(single quote)
+    
+    * An arbitrary Unicode scalar, written as \u{n}, where n is a 1-8 digit hexadecimal number with a value equal to a valid Unicode code point
