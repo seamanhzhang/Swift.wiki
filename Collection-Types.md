@@ -6,8 +6,6 @@
 
 * Iterating over an array with the for-in loop:
     
-    for item in shoppingList {
-
-        print(item)
-
-    }
+>    for item in shoppingList {
+>        print(item)
+>    }
