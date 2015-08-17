@@ -12,3 +12,22 @@
     * **while** evaluates its condition at the start of each pass through the loop.
 
     * **repeat-while** evaluates its condition at the end of each pass through the loop.
+
+>     while condition {
+>        statements }
+
+>     repeat {
+>         statements 
+>     } while condition
+
+* Swift's **switch** statement form:
+
+>     switch some value to consider {
+>     case value 1 :
+>          respond to value 1
+>     case value 2, value3 :
+>          respond to value 2 or 3
+>     default:
+>          otherwise, do something else
+
+* In contrast with switch statements in C and Object-C, switch statements in swift do not fall through the bottom of each case and into the next one by default. 
