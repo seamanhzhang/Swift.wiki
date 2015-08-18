@@ -31,3 +31,61 @@
 >          otherwise, do something else
 
 * In contrast with switch statements in C and Object-C, switch statements in swift do not fall through the bottom of each case and into the next one by default. 
+
+* Values in switch cases can be checked for their inclusion in an interval.
+
+>     switch apronximateCount {
+>     case 0:
+>        naturalCount = "no"
+>     case 1..<5:
+>        naturalCount = "a few"
+>     case 5..<12:
+>        naturalCount = "several"
+>     default:
+>        naturalCount = "many"
+>     }
+
+* Can use tuples to test multiple values in the same switch statement:
+
+>     let somePoint = (1, 1)
+>     switch somePoint {
+>     case (0,0):
+>        print("(0,0) is at the origin")
+>     case (_,0):
+>        print("(\(somePoint.0),0) is on the x-axis")
+>     case (0,_):
+>        print("(0,\(somePoint.1)) is on the y-axis")
+>     case (-2...2, -2...2):
+>        print("(\(somePoint.0), \(somePoint.1)) is inside the box")
+>     default:
+>        print("(\(somePoint.0), \(somePoint.1)) is outside of the box")
+>     }
+
+* A switch case can bind the value or values it matches to temporary constants or variables, for use in the body of the case:
+
+>     let anotherPoint = (2, 0)
+>     switch anotherPoint {
+>     case (let x, 0):
+>        print("on the x-axis with an x value of \(x)")
+>     case (0, let y):
+>        print("on the y-axis with an y value of \(y)")
+>     case (let x, let y):
+>        print("somewhere else at (\(x), \(y))")
+
+* A switch case can use a where clause to check for additional conditions:
+
+>     let yetAnotherPoint = (1,-1)
+>     switch yetAnotherPoint {
+>     case let (x, y) where x == y:
+>        print("(\(x), \(y)) is on the line x == y")
+>     case let (x, y) where x == -y:
+>        print("(\(x), \(y)) is on the line x == -y")
+>     case let (x, y)
+>        print ("(\(x), \(y)) is just some arbitrary point")
+>     }
+
+* The _continue_ statement tells a loop to stop what it is doing and start again at the beginning of the next iteration through the loop.
+
+* The _break_ statement ends execution of an entire control flow statement immediately.
+
+* The _fallthrough_ keyword does not check the case conditions for the switch case that it causes execution to fall into. The _fallthrough_ keyword simply causes code execution to move directly to the statements inside the next case (or default case) block, as in C's standard switch statement behaviour.
