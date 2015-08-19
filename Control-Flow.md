@@ -89,3 +89,26 @@
 * The _break_ statement ends execution of an entire control flow statement immediately.
 
 * The _fallthrough_ keyword does not check the case conditions for the switch case that it causes execution to fall into. The _fallthrough_ keyword simply causes code execution to move directly to the statements inside the next case (or default case) block, as in C's standard switch statement behaviour.
+
+* Can mark a loop statement or conditional statement with a statement label, use break or continue to end or continue the execution of the labeled statement:
+
+>     label name: while condition {
+>        statements
+>     }
+
+* A **guard** statement, like an if statement, executes statements depending on the Boolean value of an expression. Can use a **guard** statement to require that a condition must be true in order for the code after the guard statement to be executed. Unlike an if statement, a guard statement always has an else clause - the code inside the else clause is executed if the condition is not true:
+
+>     func greet(person: [String: String]) {
+>        guard let name = person["name"] else {
+>           return
+>        }
+
+>        print("Hello \(name)!")
+
+>        guard let location = person["location"] else {
+>           print("I hope the weather is nice near you.")
+>           return
+>        }
+
+>        print("I hope the weather is nice in \(location).")
+>     }
