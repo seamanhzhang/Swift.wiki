@@ -15,3 +15,15 @@
 >     }
 
 >     someFunction(1, secondParameterName: 2)
+
+* A variadic parameter accepts zero or more values of a specified type. The values passed to a variadic parameter are made available within the function's body as an array of the appropriate type.
+
+>     func sumAll(numbers: Double...) -> Double {
+>        var total: Double = 0
+>        for number in numbers {
+>           total += number
+>        }
+>        return total
+>     }
+
+>     sumAll(1,2,3,4) //return value is 9
