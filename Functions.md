@@ -27,3 +27,9 @@
 >     }
 
 >     sumAll(1,2,3,4) //return value is 9
+
+* Function parameters are constants by default.
+
+* Define variable parameters by prefixing the parameter name with the keyword _var_; variable parameters can be changed in function body, don't change the parameters'  original value.
+
+* Define in-out parameters by prefixing the parameter name with the keyword _inout_, can modify original parameters's value, and persist after the function call had ended.
