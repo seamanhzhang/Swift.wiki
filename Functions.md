@@ -33,3 +33,9 @@
 * Define variable parameters by prefixing the parameter name with the keyword _var_; variable parameters can be changed in function body, don't change the parameters'  original value.
 
 * Define in-out parameters by prefixing the parameter name with the keyword _inout_, can modify original parameters's value, and persist after the function call had ended.
+
+* Every function has a specific function type, made up of the parameter types and the return type of the function. For example: (Int, Int) -> Int, () -> void, (String, Int) -> String, etc.
+
+* Use function types just like any other types in Swift. Can define a constant or variable to be of a function type and assign an appropriate function to that variable; can use a function type as a parameter type for another function; can use a function type as the return type of another function.
+
+* Can also define functions inside the bodies of other functions, know as nested functions. Nested functions are hidden from the outside world by default, but can still be called and used by their enclosing function. An enclosing function can also return one of its nested functions to allow the nested function to be used in another scope.
