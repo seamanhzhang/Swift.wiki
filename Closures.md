@@ -15,3 +15,7 @@
 >    { (Parameters) -> return type in 
 >       statements
 >    }
+
+* A closure can capture constants and variables from the surrounding context in which it is defined. The closure can then refer to and modify the values of those constants and variables from within its body, even if the original scope that defined the constants and variables no longer exists.
+
+* Functions and closures are _reference_ types.
