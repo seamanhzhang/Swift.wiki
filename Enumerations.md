@@ -27,3 +27,31 @@
 >        case LineFeed = "\n"
 >        case CarriageReturn = "\r"
 >     }
+
+* Swift can automatically assign the raw values; when integers are used for raw values, the implicit value for each member is one more than the previous member; when strings are used for raw values, the implicit value for each member is the text of that member's name.
+
+>     enum Planet : Int {
+>        case Mercury = 1, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune
+>     }
+
+>     enum CompassPoint: String {
+>        case North, South, East, West
+>     }
+
+* Can access the raw value of an enumeration member with its rawValue property:
+
+>     let earthsOrder = Planet.Earth.rawValue   // 3
+>     let sunsetDirection = CompassPoint.West.rawValue // "West"
+
+* If define an enumeration with a raw-value type, the enumeration automatically receives an initializer that takes a value of the raw value's type (as a parameter called rawValue) and returns either an enumeration member or nil.
+
+>     let possiblePlanet = Planet(rawValue: 7)
+>     // possiblePlanet is of type Planet? and equals Planet.Uranus
+
+* A _recursive enumeration_ is an enumeration that has another instance of the enumeration as the associated value for one or more of the enumeration members. Indicate that an enumeration member is recursive by writing _indirect_ before it.
+
+>     enum ArithmeticExpression {
+>        case Number(Int)
+>        indirect case Addition(ArithmeticExpression, ArithmeticExpression)
+>        indirect case Multiplication(ArithmeticExpression, ArithmeticExpression)
+>     }
